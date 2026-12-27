@@ -135,6 +135,20 @@ E-E-A-T provides a valuable foundation for both SEO and AEO. By demonstrating ex
 
 The main goal is not simply to rank higher or receive AI citations. It is to become a reliable source of information that people can trust.
 
+
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube-nocookie.com/embed/vTQ7zeFuaSg"
+    title="Understanding E-E-A-T for SEO and AEO"
+    style="width:100%; height:auto; aspect-ratio:16/9; border:0;"
+    loading="lazy"
+    allow="encrypted-media; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+</iframe>
+
+
 <h2 id="about-the-author">About the Author</h2>
 
 **Ali Fallahi** writes about user experience research, accessible web design, AI search, and trust in robots and AI. His personal blog explores how these areas can contribute to clearer, more accessible and trustworthy digital experiences.
