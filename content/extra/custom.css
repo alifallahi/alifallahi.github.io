@@ -2,6 +2,6 @@
 margin: 1.5px;
 }
 
-nav{
-text-align: left;
+main nav{
+text-align: left !important;
 }
