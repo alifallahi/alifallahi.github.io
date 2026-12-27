@@ -15,7 +15,7 @@ from pelican.themes import reflex
 THEME = reflex.path()
 
 SITETITLE = "Ali Fallahi"
-SITESUBTITLE = "UX research · Web design · Trust in AI"
+SITESUBTITLE = "AI UX research · Web design · Trust in AI"
 SITEDESCRIPTION = ("Ali Fallahi writes about AI UX research, accessible web design, AI search and "
                    "trust in AI and robots, drawing on a PhD in human-robot interaction (HRI).")
 
