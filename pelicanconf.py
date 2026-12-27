@@ -47,3 +47,12 @@ OG_LOCALE = "en_GB"
 COPYRIGHT_YEAR = 2026
 COPYRIGHT_NAME = "Ali Fallahi"
 CC_LICENSE = {}
+
+from pathlib import Path
+
+THEME_STATIC_PATHS = [
+    "static",
+    str(Path(__file__).resolve().parent / "custom-assets"),
+]
+
+CSS_FILE = "custom.css"
