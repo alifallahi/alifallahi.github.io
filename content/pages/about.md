@@ -33,7 +33,7 @@ I have taught computing students in the UK and Iran, including as an Associate L
 
 ## What I write about
 
-- ** AI UX research:** practical ways to learn what users need
+- **AI UX research:** practical ways to learn what users need
 - **Accessible web design:** building pages that work for everyone
 - **SEO and AI search:** how people find information, from search engines to AI tools
 - **Trust in AI and robots:** lessons from my research
