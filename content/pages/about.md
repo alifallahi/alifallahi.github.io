@@ -30,9 +30,8 @@ I have taught computing students in the UK and Iran, including as an Associate L
 
 ## Contact
 
-I'm based in Coventry and open to research, teaching, UX and web roles.
+I'm based in UK and open to research, teaching, UX and web roles.
 
-- Email: [ali.fallahirahmatabadi@gmail.com](mailto:ali.fallahirahmatabadi@gmail.com)
 - LinkedIn: [linkedin.com/in/ali-fallahi](https://www.linkedin.com/in/ali-fallahi/)
 - GitHub: [github.com/alifallahi](https://github.com/alifallahi)
 - Personal website: [sites.google.com/view/alifallahi](https://sites.google.com/view/alifallahi)
