@@ -20,7 +20,7 @@ SITEDESCRIPTION = ("Ali Fallahi writes about AI UX research, accessible web desi
                    "trust in AI and robots, drawing on a PhD in human-robot interaction (HRI).")
 
 STATIC_PATHS = ["images"]
-SITELOGO = "/images/profile.png"
+SITELOGO = "https://alifallahi.github.io/images/profile.png"
 FAVICON = "/images/profile.png"
 
 MAIN_MENU = True
@@ -34,11 +34,8 @@ LINKS = (
     ("Personal website (CV)", "https://sites.google.com/view/alifallahi"),
 )
 
-LINKS = (
-    ("LinkedIn", "https://www.linkedin.com/in/ali-fallahi/"),
-)
-
 SOCIAL = (
+    ("linkedin", "https://www.linkedin.com/in/ali-fallahi/"),
     ("github", "https://github.com/alifallahi"),
 )
 
