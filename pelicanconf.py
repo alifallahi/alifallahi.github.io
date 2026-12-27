@@ -50,9 +50,10 @@ CC_LICENSE = {}
 
 from pathlib import Path
 
-THEME_STATIC_PATHS = [
-    "static",
-    str(Path(__file__).resolve().parent / "custom-assets"),
-]
+STATIC_PATHS = ["images", "extra"]
 
-CSS_FILE = "custom.css"
+EXTRA_PATH_METADATA = {
+    "extra/custom.css": {"path": "static/custom.css"},
+}
+
+CUSTOM_CSS = "static/custom.css"
