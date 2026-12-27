@@ -5,5 +5,5 @@ Author: Ali Fallahi
 
 Welcome to my personal blog!
 
-Here I share my interests in UX research,
+Here I share my interests in AI UX research,
 web accessibility, and artificial intelligence.
