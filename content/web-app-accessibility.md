@@ -310,6 +310,18 @@ By combining accessible design, transparent information, reliable content and co
 
 Accessibility is not an optional feature or a one-time task. It should remain a central part of the design and development process.
 
+<iframe
+    width="560"
+    height="315"
+    src="https://www.youtube-nocookie.com/embed/dHZ0s0vExX8"
+    title="Web Accessibility in 49 Seconds: The 4 WCAG Principles"
+    style="width:100%; height:auto; aspect-ratio:16/9; border:0;"
+    loading="lazy"
+    allow="encrypted-media; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+</iframe>
+
 <h2 id="about-the-author">About the Author</h2>
 
 **Ali Fallahi** writes about user experience research, accessible web design, AI search, and trust in robots and AI. His personal blog explores how these areas can contribute to clearer, more accessible and trustworthy digital experiences.
